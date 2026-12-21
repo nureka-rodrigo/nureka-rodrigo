@@ -50,20 +50,20 @@
 
 ```text
 🌞 Morning                2009 commits        ████████░░░░░░░░░░░░░░░░░   30.43 % 
-🌆 Daytime                2825 commits        ███████████░░░░░░░░░░░░░░   42.79 % 
-🌃 Evening                1594 commits        ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
+🌆 Daytime                2825 commits        ███████████░░░░░░░░░░░░░░   42.78 % 
+🌃 Evening                1595 commits        ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
 🌙 Night                  174 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
 Monday                   491 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
-Tuesday                  2665 commits        ██████████░░░░░░░░░░░░░░░   40.37 % 
+Tuesday                  2665 commits        ██████████░░░░░░░░░░░░░░░   40.36 % 
 Wednesday                1077 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.31 % 
 Thursday                 1211 commits        █████░░░░░░░░░░░░░░░░░░░░   18.34 % 
 Friday                   405 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
 Saturday                 447 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
-Sunday                   306 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 % 
+Sunday                   307 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
 ```
 
 
@@ -73,44 +73,44 @@ Sunday                   306 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Colombo
 
 💬 Programming Languages: 
-TypeScript               1 hr 44 mins        ███████████░░░░░░░░░░░░░░   45.02 % 
-Other                    42 mins             █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
-Markdown                 33 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
-Python                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
-HTML                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+Python                   23 mins             █████████░░░░░░░░░░░░░░░░   34.83 % 
+TypeScript               22 mins             █████████░░░░░░░░░░░░░░░░   34.56 % 
+HTML                     12 mins             █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
+Markdown                 5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
+YAML                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.98 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 38 mins       ████████████████████████░   94.01 % 
-IntelliJ IDEA            13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+Claude Code              1 hr 2 mins         ████████████████████████░   94.33 % 
+IntelliJ IDEA            3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
 
 💻 Operating System: 
-Windows                  3 hrs 52 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 6 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 50 mins (99.3%)
+⏱ AI Coding Time: 1 hr 6 mins (100.0%)
 
-✍️ 3,248 lines written by AI, 4 lines written by hand (99.88% AI-written)
+✍️ 1,659 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 985,287 Input Tokens, 295,124 Output Tokens
+🔤 511,679 Input Tokens, 137,062 Output Tokens
 
-💵 $25.75 Estimated AI Cost This Week
+💵 $12.39 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 24 AI Prompts
+🧠 3 AI Sessions, 6 AI Prompts
 
-Opus                     3,251 lines         █████████████████████████   100.00 % 
+Opus                     1,661 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.88% of written lines came from AI
-📄 Detailed Prompter — average 715 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.12% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 51 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 20/12/2026 05:28:22 UTC
+ Last Updated on 21/12/2026 06:01:32 UTC
 <!--END_SECTION:waka-->
 
 ###
