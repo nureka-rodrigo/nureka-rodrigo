@@ -131,7 +131,7 @@ No AI Coding Activity Tracked This Week
             <td align="center">
                 <h2>🎧 LISTEN WITH ME 🎧</h2>
                 <a href="https://open.spotify.com/user/zjqfkmbawszam1irs05fwxsls">
-                    <img src="https://spotify-recently-played-readme.vercel.app/api?user=zjqfkmbawszam1irs05fwxsls&count=5&unique=true" alt="Spotify recently played"  />
+                    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=zjqfkmbawszam1irs05fwxsls&count=5&unique=true" alt="Spotify recently played"  />
                 </a>
             </td>
             <td align="center">
